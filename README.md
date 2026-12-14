@@ -3,15 +3,15 @@
 게임 테크트리처럼 노드를 눌러 땅고의 역사·인물·동작·대회 이야기를 따라가는 정적 홈페이지입니다.
 외부 CDN 없이 순수 HTML/CSS/JS 단일 파일(`index.html`)로 동작합니다.
 
-## 구성 — 5개 라인, 48개 노드
+## 구성 — 5개 라인, 73개 노드
 
-- 🎵 음악사 (10): 기원 → Guardia Vieja/Nueva → 가르델 → 황금기 빅 포 → 로돌포 비아지 → 우고 두발 → 피아졸라 → 전자탱고 → UNESCO
-- 🕺 댄서·밀롱게로 (10): Petróleo부터 Chicho Frúmboli까지
+- 🎵 음악사 (33): 기원 → Guardia Vieja/Nueva → 피르뽀 → 가르델 → 아다 팔꼰·띠따 메레쇼 → 황금기 빅 포 → 디 사를리·뿌글리에세 → 가수들 → 비아지 → 두발 → 피아졸라 → 전자탱고 → UNESCO
+- 🕺 댄서·밀롱게로 (12): El Cachafaz → Petróleo → Pepito Avellaneda부터 Chicho Frúmboli까지
 - 💃 피구라 (11): caminata → ocho → giro → sacada → boleo → gancho → volcada/colgada 등
 - 🌍 현대 발전 (9): 쇠퇴 → 1983 파리 부활 → Forever Tango → 누에보 → 한국 땅고 → 밀롱가 코드 → 온라인 시대
 - 🏆 대회·문디알 (8): Mundial de Tango 2003 → 피스타/에세나리오 → 심사 기준 → 아시아 예선 등
 
-각 노드에는 핵심 설명(2~4문장), 출처 링크, 연결된 다음 노드 버튼이 들어 있습니다.
+각 노드에는 설명, 출처 링크, 연결된 다음 노드 버튼이 들어 있습니다. 인물 노드는 한 편의 이야기처럼 읽히도록 길게(2,500~4,000자) 쓰고, 사실·전설·논쟁이 갈리는 대목은 본문에 `[확인]`·`[전설]`·`[논쟁]`으로 표시합니다.
 라인을 넘나드는 연결(예: 비아지 ↔ 우고 두발, Petróleo ↔ giro/boleo, 살롱/무대 ↔ 피스타/에세나리오)도 버튼으로 이동할 수 있습니다.
 
 원본 지식 노트: `~/workspace/tango-knowledge/` (music-history, dancers-milongueros, figures, modern-development, competitions-mundial)
