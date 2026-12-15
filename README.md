@@ -1,56 +1,78 @@
 # 땅고 테크트리 | Bailamos Tango
 
-게임 테크트리처럼 노드를 눌러 땅고의 역사·인물·동작·대회 이야기를 따라가는 정적 홈페이지입니다.
+시대를 가로로, 갈래를 세로로 놓은 **아르헨티나 탱고(땅고) 계보 지도**입니다. 게임 테크트리처럼 노드를 누르면 그 인물·악단·동작의 선대와 후대가 한눈에 밝아집니다.
 외부 CDN 없이 순수 HTML/CSS/JS 단일 파일(`index.html`)로 동작합니다.
 
-## 구성 — 5개 라인, 73개 노드
+- **라이브**: https://bailamostango.github.io/Tango-tree/
 
-- 🎵 음악사 (33): 기원 → Guardia Vieja/Nueva → 피르뽀 → 가르델 → 아다 팔꼰·띠따 메레쇼 → 황금기 빅 포 → 디 사를리·뿌글리에세 → 가수들 → 비아지 → 두발 → 피아졸라 → 전자탱고 → UNESCO
-- 🕺 댄서·밀롱게로 (12): El Cachafaz → Petróleo → Pepito Avellaneda부터 Chicho Frúmboli까지
-- 💃 피구라 (11): caminata → ocho → giro → sacada → boleo → gancho → volcada/colgada 등
-- 🌍 현대 발전 (9): 쇠퇴 → 1983 파리 부활 → Forever Tango → 누에보 → 한국 땅고 → 밀롱가 코드 → 온라인 시대
-- 🏆 대회·문디알 (8): Mundial de Tango 2003 → 피스타/에세나리오 → 심사 기준 → 아시아 예선 등
+## 구성 — 6시대 × 9갈래, 105개 노드
 
-각 노드에는 설명, 출처 링크, 연결된 다음 노드 버튼이 들어 있습니다. 인물 노드는 한 편의 이야기처럼 읽히도록 길게(2,500~4,000자) 쓰고, 사실·전설·논쟁이 갈리는 대목은 본문에 `[확인]`·`[전설]`·`[논쟁]`으로 표시합니다.
-라인을 넘나드는 연결(예: 비아지 ↔ 우고 두발, Petróleo ↔ giro/boleo, 살롱/무대 ↔ 피스타/에세나리오)도 버튼으로 이동할 수 있습니다.
+**가로축(시대)**
 
-원본 지식 노트: `~/workspace/tango-knowledge/` (music-history, dancers-milongueros, figures, modern-development, competitions-mundial)
+| 키 | 연도 | 시대 |
+|---|---|---|
+| `era1` | 1880–1925 | 기원·구세대 (Orígenes & Guardia Vieja) |
+| `era2` | 1925–1935 | 신세대·가르델 (Guardia Nueva & Gardel) |
+| `era3` | 1935–1955 | 황금기 (Época de Oro) |
+| `era4` | 1955–1983 | 쇠퇴와 누에보 태동 (Declive & Vanguardia) |
+| `era5` | 1983–2003 | 파리 부활·세계화 (Renacimiento & Globalización) |
+| `era6` | 2003–현재 | 문디알·현대 (Mundial & Era Contemporánea) |
 
-## 로컬 실행
+**세로축(갈래)** — 괄호는 노드 수
 
-파일을 브라우저로 바로 열거나, 간단한 서버로 띄웁니다.
+1. 🎵 음악사 (43) — 기원·구세대 → 가르델·까나로 → 황금기 빅 포와 단독 악단(다리엔소·뜨로일로·디 사를리·뿌글리에세) → 가수들 → 피아졸라·살간 → 현대 악단(꼴로르 땅고·로스 레헤스·엘 아랑께·OTFF·라 후안 다리엔소)
+2. ✍️ 시·가사와 룬파르도 (5) — 룬파르도 → 꼰뚜르시 부자 → 디세뽈로 → 만시 → 까뚜로 까스띠쇼
+3. 🎻 악기·사운드의 비밀 (4) — 반도네온의 기원과 구조, 피아노 계보, 바이올린 타악기 주법, 콘트라베이스와 아라스뜨레
+4. 🏛️ 전설의 카바레·살롱 (4) — 라 히랄다·또르또니 → 마라부·샨떼끌레르 → 루나 빠르크 → 까닝·순데를란드·신 룸보·라 비루따
+5. 🕺 댄서·밀롱게로 (15) — 엘 까차파스 → 뻬뜨롤레오 → 뻬삐또 아베샤네다·또다로·뽀르딸레아 → 꼬뻬스·가비또·뚜르꼬니·니에베스·소또 형제 → 베론·나베이라·살라스·치초·하비에르 로드리게스
+6. 🫂 스타일과 아브라소 (4) — 아브라소와 마르까, 밀롱게로·아삐라도, 비야 우르끼사, 스타일의 분화
+7. 💃 피구라(동작) (13) — 까미나따·오초·빠라다·바리다 → 히로·사까다·뜨라스삐에 → 볼레오·간초·엔로스께 → 볼까다·꼴가다 → 솔따다
+8. 🌍 현대 발전 (9) — 쇠퇴 → 1983 파리 부활 → 포에버 땅고 → 살롱 대 무대 → 유럽·아시아 확산 → 한국 땅고 → 밀롱가 코드 → 누에보 분석 → 온라인 시대
+9. 🏆 대회·문디알 (8) — 문디알의 시작 → 띠스따/에세나리오 → 심사 기준 → 역대 우승자(2024·2025 포함) → 아시아 예선 → 다른 대회 → 스타일에 미친 영향
 
-```bash
-cd tango-tree
-python3 -m http.server 8000
-# 브라우저에서 http://localhost:8000
+**합계**: 105개 (시대별 10 / 8 / 33 / 17 / 17 / 20)
+
+## 화면 기능
+
+- **2차원 보드**: 시대 컬럼 × 갈래 행. 노드가 많은 칸은 8개까지 보이고 `+N개 더 보기`로 펼칩니다.
+- **SVG 계보 연결선**: 각 노드의 `links`(후대)와 자동 계산된 역방향(선대)을 베지어 곡선으로 그립니다.
+- **클릭·호버 하이라이트**: 선택한 노드와 직접 연결된 **선대는 금색**, **후대는 붉은색**으로 밝아지고 나머지는 흐려집니다.
+- **상세 패널**: 본문 · `← 영향을 준 선대·배경` 칩 · `→ 이어진 후대·제자·연관` 칩 · 출처 링크.
+- **검색**(제목·연대·본문), **갈래 필터**, **연결선 표시 토글**, **시대 바로가기**(상단 범례 버튼).
+- **모바일**(≤1080px): 시대별 아코디언 타임라인 + 하단 시트 패널.
+- **URL 해시 호환**: `#node-id`로 바로 열립니다.
+
+## 표기·작성 기준
+
+- 인물·작품 노드는 요약하지 않고 한 편의 이야기로 씁니다(2,500자 이상, `<b>소제목</b>` 구분).
+- 사실·전설·논쟁이 갈리는 대목은 본문에 `[확인]`·`[전설]`·`[논쟁]`으로 표시합니다.
+- 스페인어 이름·용어는 아르헨티나 까스떼샤노 발음으로 한글 표기합니다(`ll`/`y`는 `ㅅ` 계열, `p`/`t`/`c`는 된소리).
+
+## 노드 추가·수정
+
+`index.html` 안의 `const NODES=[...]` 배열에 객체를 추가합니다.
+
+```js
+{id:"kebab-id", track:"music|poets|instruments|venues|dancers|styles|figures|modern|competitions",
+ eraKey:"era1|era2|era3|era4|era5|era6", era:"연도 표기",
+ title:"한글 (Español)", desc:"<b>소제목</b><br>본문…",
+ sources:[{label:"출처 이름", url:"https://..."}], links:["후대-노드-id"]}
 ```
+
+- `track`은 `TRACKS`, `eraKey`는 `ERAS` 객체의 키와 일치해야 합니다.
+- `links`는 **후대 방향**으로 적습니다. 선대는 역방향에서 자동 계산되므로 양쪽에 중복 기재하지 않습니다.
+- 없는 id를 `links`에 넣으면 연결선이 그려지지 않으므로, 추가 후 브라우저 콘솔에서 확인합니다.
+
+원본 지식 노트: `~/workspace/tango-knowledge/`
 
 ## GitHub Pages 배포
 
-1. GitHub에 새 저장소를 만듭니다 (예: `tango-tree`).
-2. 이 폴더의 `index.html`과 `README.md`를 저장소에 푸시합니다.
+저장소 Settings → Pages → Source `Deploy from a branch`, Branch `main` / `(root)`.
+`index.html`을 수정해 `git push`하면 1분 안에 https://bailamostango.github.io/Tango-tree/ 에 반영됩니다.
+
+## 로컬 실행
 
 ```bash
-git init
-git add index.html README.md
-git commit -m "땅고 테크트리"
-git branch -M main
-git remote add origin https://github.com/<계정>/tango-tree.git
-git push -u origin main
-```
-
-3. 저장소 Settings → Pages → Source를 `Deploy from a branch`, Branch를 `main` / `(root)`로 설정합니다.
-4. 잠시 뒤 `https://<계정>.github.io/tango-tree/` 에서 열립니다.
-
-기존 홈페이지 저장소(allgreektomee/bailamos)에 넣고 싶다면, 그 저장소에 `tango-tree/index.html`로 복사해 푸시하면 Vercel 배포와 함께 `btstango.com/tango-tree` 경로로 서비스할 수 있습니다(라우팅 설정에 따라 다를 수 있으니 배포 후 확인).
-
-## 노드 추가/수정
-
-`index.html` 안의 `const NODES=[...]` 배열에 객체를 추가하면 됩니다.
-
-```js
-{id:"kebab-id", track:"music|dancers|figures|modern|competitions",
- title:"한글 (Español)", era:"연도/시대", desc:"핵심 설명",
- sources:[{label:"출처 이름", url:"https://..."}], links:["연결-노드-id"]}
+python3 -m http.server 8000
+# 브라우저에서 http://localhost:8000
 ```
