@@ -82,6 +82,47 @@ td.r{width:46px;font-weight:900;color:#8e1f1f}td .orig{color:#a08c72;font-size:1
 .cat{font-weight:900;margin-top:18px}.note{color:#8a7a68;font-size:14px}.empty{padding:30px 0;color:#8a7a68}
 footer{max-width:860px;margin:0 auto;padding:24px 18px 50px;color:#a08c72;font-size:14px;border-top:1px solid #e3d9c8}
 @media(max-width:640px){.hero h1{font-size:32px}nav.top{display:none}.prevnext{grid-template-columns:1fr}}
+/* 시대 페이지 · 접기 */
+.hero{position:relative;overflow:hidden;border-radius:22px;padding:34px 26px 26px;margin-top:22px;color:#fff;background:linear-gradient(135deg,#3a1414,#8e1f1f 55%,#b96a2b)}
+.hero::after{content:'♪';position:absolute;right:8px;top:-38px;font-size:190px;font-weight:900;color:rgba(255,255,255,.10);line-height:1}
+.hero h1{position:relative;z-index:1}.hero p{position:relative;z-index:1;color:#f3dfc9}
+.era-index{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 6px}
+.era-card{position:relative;overflow:hidden;text-align:left;border:1.5px solid #e3d9c8;background:#fff;border-radius:16px;padding:16px 16px 14px;cursor:pointer;font:inherit;color:inherit}
+.era-card::before{content:'';position:absolute;inset:0 0 auto 0;height:7px;background:linear-gradient(90deg,var(--c),var(--c2))}
+.era-card .no{font-size:30px;font-weight:900;color:var(--c);line-height:1}
+.era-card .nm{font-size:18px;font-weight:900;margin:6px 0 1px}
+.era-card .rg{color:#a08c72;font-weight:700;font-size:13.5px}
+.era-card .cr{color:#6f6152;font-size:13.5px;line-height:1.5;margin:8px 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.era-card .ct{font-size:12.5px;font-weight:800;color:var(--c)}
+.era-card.on{border-color:var(--c);box-shadow:0 8px 24px rgba(60,30,10,.14)}
+.era-card.on::after{content:'보는 중';position:absolute;top:14px;right:12px;background:var(--c);color:#fff;font-size:11.5px;font-weight:900;border-radius:999px;padding:3px 9px}
+.era-hero{position:relative;overflow:hidden;border-radius:22px;color:#fff;padding:30px 26px 24px;margin-top:26px;background:linear-gradient(135deg,var(--c),var(--c2));scroll-margin-top:76px}
+.era-hero::after{content:attr(data-no);position:absolute;right:2px;top:-30px;font-size:170px;font-weight:900;color:rgba(255,255,255,.13);line-height:1}
+.era-hero .era-num{color:#ffe9c9;position:relative;z-index:1}
+.era-hero h2{font-size:36px;margin:2px 0 6px;position:relative;z-index:1;line-height:1.2}
+.era-hero .era-core{position:relative;z-index:1;margin:8px 0 0;max-width:620px}
+.era-hero .meta-line{position:relative;z-index:1;margin-top:14px;display:flex;gap:6px;flex-wrap:wrap}
+.era-hero .meta-line span{background:rgba(255,255,255,.18);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:800}
+.pager{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 0 4px}
+.pager button{border:1.5px solid #ddd2c2;background:#fff;border-radius:999px;padding:10px 18px;font:inherit;font-weight:850;cursor:pointer}
+.pager button:disabled{opacity:.35;cursor:default}
+.pager .dots{display:flex;gap:6px}.pager .dots i{width:9px;height:9px;border-radius:50%;background:#ddd2c2;display:block}
+.pager .dots i.on{background:#8e1f1f;width:26px;border-radius:99px}
+.fold{margin-top:14px;background:#fff;border:1.5px solid #e3d9c8;border-radius:16px;overflow:hidden}
+.fold>button{width:100%;display:flex;align-items:center;gap:12px;text-align:left;border:0;background:none;padding:17px 18px;font:inherit;cursor:pointer;color:inherit}
+.fold .fno{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:18px;background:linear-gradient(135deg,var(--c),var(--c2))}
+.fold .fnm{font-size:19px;font-weight:900;line-height:1.3}
+.fold .frg{color:#a08c72;font-weight:700;font-size:13px}
+.fold .fct{margin-left:auto;flex:none;color:#8a7a68;font-weight:800;font-size:13.5px}
+.fold .chev{flex:none;font-size:18px;color:#a08c72;transition:transform .2s}
+.fold.open .chev{transform:rotate(180deg)}
+.fold .fbody{display:none;padding:2px 18px 20px;border-top:1px solid #f0e6d4}
+.fold.open .fbody{display:block}
+.fold-tools{display:flex;gap:8px;margin:14px 0 2px}
+.fold-tools button{border:1.5px solid #ddd2c2;background:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-size:14px;font-weight:800;cursor:pointer}
+.card{border-left:5px solid var(--gc,#e3d9c8)}
+@media(max-width:640px){.era-index{grid-template-columns:repeat(2,1fr)}.era-hero h2{font-size:29px}.hero{padding:26px 20px 20px}}
+
 </style></head><body>
 <header><div class="hin"><a class="logo" href="#/">땅고 <span>연표</span></a>
 <nav class="top"><a href="#/" data-nav="home">연표</a><a href="#/tracks" data-nav="tracks">갈래</a><a href="#/mundial" data-nav="mundial">문디알</a></nav>
@@ -112,6 +153,12 @@ NODES.forEach(n=>(n.links||[]).forEach(l=>{if(byId[l])parents[l].push(n.id)}));
 const app=document.getElementById('app'),qEl=document.getElementById('q');
 let viewMode=localStorage.getItem('tt-view')||'era';
 let filter=localStorage.getItem('tt-filter')||'all';
+let layout=localStorage.getItem('tt-layout')||'page';
+let eraPage=localStorage.getItem('tt-era')||'era1';
+const openEras=new Set(['era1']);let showCount=12;
+function keepScroll(fn){const y=window.scrollY;fn();requestAnimationFrame(()=>window.scrollTo(0,y))}const openDecades=new Set();const openYears=new Set();
+const ERA_THEME={era1:['#8a5a1d','#c98f2e'],era2:['#14655a','#2b9a83'],era3:['#8e1f1f','#c2452d'],era4:['#2e3a7d','#5a6bc0'],era5:['#6d2a63','#a34d92'],era6:['#144d3a','#2b8a5e']};
+const GROUP_COLOR={music:'#8e1f1f',songs:'#b96a2b',dancers:'#14655a',figures:'#2e3a7d',modern:'#6d2a63',competitions:'#144d3a'};
 const readSet=new Set(JSON.parse(localStorage.getItem('tt-read')||'[]'));
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function shortTitle(n){return n.title.replace(/\s*\([^)]*\)\s*$/,'')}
@@ -123,7 +170,7 @@ function sorted(list){return [...list].sort((a,b)=>yearNum(a)-yearNum(b)||a.titl
 function filtered(list){return filter==='all'?list:list.filter(n=>groupOf[n.track]&&groupOf[n.track].id===filter)}
 function card(n){
  const done=readSet.has(n.id);
- return `<div class="tl-item ${done?'read':''}"><a class="card" href="#/n/${n.id}">
+ return `<div class="tl-item ${done?'read':''}"><a class="card" style="--gc:${GROUP_COLOR[groupOf[n.track]?.id]||'#e3d9c8'}" href="#/n/${n.id}">
  <div class="yr">${esc(String(n.era||'').split('·')[0].trim())}</div>
  <div class="tt">${esc(shortTitle(n))}</div>
  <div class="ds">${esc(leadOf(n).slice(0,110))}</div>
@@ -133,44 +180,92 @@ function controls(){
  return `<div class="controls"><div class="seg">
  <button class="${viewMode==='era'?'on':''}" onclick="setView('era')">시대별</button>
  <button class="${viewMode==='year'?'on':''}" onclick="setView('year')">연도순 전체</button></div>
- ${[['all','전체'],...GROUPS.map(g=>[g.id,g.name])].map(([id,name])=>`<button class="chip ${filter===id?'on':''}" onclick="setFilter('${id}')">${name}</button>`).join('')}
- </div>`;
+  ${[['all','전체'],...GROUPS.map(g=>[g.id,g.name])].map(([id,name])=>`<button class="chip ${filter===id?'on':''}" onclick="setFilter('${id}')">${name}</button>`).join('')}
+  ${viewMode==='era'?`<div class="seg"><button class="${layout==='page'?'on':''}" onclick="setLayout('page')">시대 페이지</button><button class="${layout==='fold'?'on':''}" onclick="setLayout('fold')">접어서 보기</button></div>`:''}
+  </div>`;
 }
 window.setView=v=>{viewMode=v;localStorage.setItem('tt-view',v);home()};
-window.setFilter=f=>{filter=f;localStorage.setItem('tt-filter',f);home()};
+window.setFilter=f=>{filter=f;showCount=12;localStorage.setItem('tt-filter',f);home()};
+window.setLayout=v=>{layout=v;localStorage.setItem('tt-layout',v);home()};
+window.selectEra=(key,scroll)=>{eraPage=key;showCount=12;localStorage.setItem('tt-era',key);viewMode='era';layout='page';localStorage.setItem('tt-view','era');localStorage.setItem('tt-layout','page');home();if(scroll!==false)setTimeout(()=>{const el=document.getElementById('era-page');if(el)el.scrollIntoView({behavior:'smooth'})},30)};
+window.toggleEra=key=>keepScroll(()=>{openEras.has(key)?openEras.delete(key):openEras.add(key);home()});
+window.moreItems=()=>keepScroll(()=>{showCount+=12;home()});
+window.lessItems=()=>{showCount=12;home();const el=document.getElementById('era-page');if(el)el.scrollIntoView()};
+window.foldAll=open=>{openEras.clear();if(open)ERAS.forEach(([k])=>openEras.add(k));home()};
+window.toggleDecade=d=>keepScroll(()=>{openDecades.has(d)?openDecades.delete(d):openDecades.add(d);home()});
+window.toggleYear=y=>{openYears.has(y)?openYears.delete(y):openYears.add(y);mundialPage()};
+function eraBody(key){
+ const info=ERA_INFO[key]||{};const items=sorted(filtered(NODES.filter(n=>n.eraKey===key)));
+ return `<div class="era-easy"><b>처음 보는 사람에게</b><br>${esc(info.easy||'')}</div>
+  <h3 style="margin:20px 0 4px">전환점</h3><div class="turns">${(info.turns||[]).map(t=>`<div class="turn"><b>${esc(t.t)}</b><p>${esc(t.d)}</p></div>`).join('')}</div>
+  <details class="more"><summary>왜 다음 시대로 넘어갔을까 · 공부 포인트</summary>
+  <p>${esc(info.next||'')}</p><p style="color:#55483a">${esc(info.study||'')}</p></details>
+  ${items.length?`<div class="timeline">${items.slice(0,showCount).map(card).join('')}</div>
+  ${items.length>showCount?`<div class="fold-tools" style="justify-content:center"><button onclick="moreItems()">다음 ${Math.min(12,items.length-showCount)}개 보기 · 남은 ${items.length-showCount}개</button></div>`:''}
+  ${showCount>12&&items.length>12?`<div class="fold-tools" style="justify-content:center"><button onclick="lessItems()">항목 접기</button></div>`:''}`:'<p class="empty">이 갈래 항목이 없습니다.</p>'}`;
+}
+function eraIndex(){
+ return `<div class="era-index">${ERAS.map(([key,name,range],i)=>{
+  const all=NODES.filter(n=>n.eraKey===key);const done=all.filter(n=>readSet.has(n.id)).length;
+  const [c,c2]=ERA_THEME[key];
+  return `<button class="era-card ${layout==='page'&&eraPage===key?'on':''}" style="--c:${c};--c2:${c2}" onclick="selectEra('${key}')">
+   <div class="no">${i+1}</div><div class="nm">${name}</div><div class="rg">${range}</div>
+   <div class="cr">${esc((ERA_INFO[key]||{}).core||'')}</div>
+   <div class="ct">항목 ${all.length}개 · 읽음 ${done}개</div></button>`}).join('')}</div>`;
+}
+function pager(idx){
+ const prev=ERAS[idx-1],next=ERAS[idx+1];
+ return `<div class="pager"><button ${prev?`onclick="selectEra('${prev[0]}')"`:'disabled'}>‹ 이전 시대</button>
+  <div class="dots">${ERAS.map((e,i)=>`<i class="${i===idx?'on':''}"></i>`).join('')}</div>
+  <button ${next?`onclick="selectEra('${next[0]}')"`:'disabled'}>다음 시대 ›</button></div>`;
+}
 function home(){
  const pct=Math.round(readSet.size/NODES.length*100);
  let h=`<div class="hero"><h1>땅고는 어떻게<br>지금의 춤이 됐을까</h1>
- <p>1880년대 항구 동네에서 오늘의 밀롱가까지. 시대를 따라 내려가며 인물·곡·동작·사건이 왜 연결되는지 공부하는 연표입니다. 처음이면 위에서부터, 궁금한 이름이 있으면 검색하세요.</p></div>
+ <p>1880년대 항구 동네에서 오늘의 밀롱가까지. 시대를 한 장씩 넘기며 인물·곡·동작·사건이 왜 연결되는지 공부하는 연표입니다. 처음이면 1시대부터, 궁금한 이름이 있으면 검색하세요.</p></div>
  <div class="progress"><b>공부 진도 ${readSet.size} / ${NODES.length}</b> <span style="color:#8a7a68">읽은 항목은 연표에 표시됩니다</span><div class="bar"><div class="fill" style="width:${pct}%"></div></div></div>
- ${controls()}
- <div class="era-jump">${ERAS.map(([k,name,range],i)=>`<a href="#era-${k}" onclick="jumpEra(event,'${k}')">${i+1}. ${name}<small>${range}</small></a>`).join('')}</div>`;
+ ${controls()}`;
  if(viewMode==='era'){
-  ERAS.forEach(([key,name,range],i)=>{
-   const info=ERA_INFO[key]||{};const items=sorted(filtered(NODES.filter(n=>n.eraKey===key)));
-   h+=`<section class="era" id="era-${key}"><div class="era-head">
-   <div class="era-num">제${i+1}시대 · ${range}</div><h2>${name}</h2>
-   <p class="era-core">${esc(info.core||'')}</p>
-   <div class="era-easy"><b>처음 보는 사람에게</b><br>${esc(info.easy||'')}</div>
-   <h3 style="margin:20px 0 4px">전환점</h3><div class="turns">${(info.turns||[]).map(t=>`<div class="turn"><b>${esc(t.t)}</b><p>${esc(t.d)}</p></div>`).join('')}</div>
-   <details class="more"><summary>왜 다음 시대로 넘어갔을까 · 공부 포인트</summary>
-   <p>${esc(info.next||'')}</p><p style="color:#55483a">${esc(info.study||'')}</p></details>
-   </div>
-   ${items.length?`<div class="timeline">${items.map(card).join('')}</div>`:'<p class="empty">이 갈래 항목이 없습니다.</p>'}
-   </section>`;
-  });
+  h+=eraIndex();
+  if(layout==='page'){
+   const idx=Math.max(0,ERAS.findIndex(e=>e[0]===eraPage));
+   const [key,name,range]=ERAS[idx];const info=ERA_INFO[key]||{};
+   const [c,c2]=ERA_THEME[key];
+   const all=NODES.filter(n=>n.eraKey===key);const done=all.filter(n=>readSet.has(n.id)).length;
+   h+=`<section class="era-hero" id="era-page" data-no="${idx+1}" style="--c:${c};--c2:${c2}">
+    <div class="era-num">제${idx+1}시대 · ${range} · ${idx+1} / ${ERAS.length} 페이지</div><h2>${name}</h2>
+    <p class="era-core">${esc(info.core||'')}</p>
+    <div class="meta-line"><span>항목 ${all.length}개</span><span>읽음 ${done}개</span></div></section>
+   ${eraBody(key)}${pager(idx)}`;
+  }else{
+   h+=`<div class="fold-tools"><button onclick="foldAll(true)">모두 펼치기</button><button onclick="foldAll(false)">모두 접기</button></div>`;
+   ERAS.forEach(([key,name,range],i)=>{
+    const [c,c2]=ERA_THEME[key];const open=openEras.has(key);
+    const cnt=filtered(NODES.filter(n=>n.eraKey===key)).length;
+    h+=`<section class="fold ${open?'open':''}" id="era-${key}" style="--c:${c};--c2:${c2}">
+     <button onclick="toggleEra('${key}')" aria-expanded="${open}"><span class="fno">${i+1}</span>
+     <span><span class="fnm">${name}</span><br><span class="frg">${range}</span></span>
+     <span class="fct">${cnt}개</span><span class="chev">▾</span></button>
+     ${open?`<div class="fbody"><p class="era-core">${esc((ERA_INFO[key]||{}).core||'')}</p>${eraBody(key)}</div>`:''}</section>`;
+   });
+  }
  }else{
-  const items=sorted(filtered(NODES));let lastDec=null;
-  h+='<div class="timeline" style="margin-top:30px">';
+  const items=sorted(filtered(NODES));const byDec=new Map();
   items.forEach(n=>{const y=yearNum(n);const dec=y===9999?'연도 미상':Math.floor(y/10)*10+'년대';
-   if(dec!==lastDec){h+=`<div class="decade">${dec}</div>`;lastDec=dec}
-   h+=card(n)});
-  h+='</div>';
+   if(!byDec.has(dec))byDec.set(dec,[]);byDec.get(dec).push(n)});
+  if(!openDecades.size&&byDec.size)openDecades.add([...byDec.keys()][0]);
+  h+=`<div class="fold-tools"><button onclick="openDecades.clear();${[...byDec.keys()].map(d=>`openDecades.add('${d}')`).join(';')};home()">모두 펼치기</button><button onclick="openDecades.clear();openDecades.add('__none');home()">모두 접기</button></div>`;
+  byDec.forEach((list,dec)=>{
+   const open=openDecades.has(dec);
+   h+=`<section class="fold ${open?'open':''}" style="--c:#8e1f1f;--c2:#c2452d">
+    <button onclick="toggleDecade('${dec}')" aria-expanded="${open}"><span class="fno">♪</span>
+    <span class="fnm">${dec}</span><span class="fct">${list.length}개</span><span class="chev">▾</span></button>
+    ${open?`<div class="fbody"><div class="timeline">${list.map(card).join('')}</div></div>`:''}</section>`;
+  });
  }
  app.innerHTML=h;setNav('home');
 }
-window.jumpEra=(e,key)=>{e.preventDefault();if(viewMode!=='era'){viewMode='era';home()}
- setTimeout(()=>{const el=document.getElementById('era-'+key);if(el)el.scrollIntoView({behavior:'smooth'})},30)};
+window.jumpEra=(e,key)=>{e.preventDefault();location.hash='#/';selectEra(key)};
 function tracksPage(){
  app.innerHTML=`<a class="back" href="#/">‹ 연표</a><h2 style="font-size:32px;margin:10px 0 4px">갈래별로 보기</h2>
  <p style="color:#6f6152">연표가 시간의 길이라면, 갈래는 주제의 길입니다.</p>
@@ -181,13 +276,21 @@ function tracksPage(){
 function trackPage(g){
  let h=`<a class="back" href="#/tracks">‹ 갈래</a><h2 style="font-size:32px;margin:10px 0 4px">${g.name}</h2>`;
  if(g.id==='competitions')h+=`<p><a class="card" href="#/mundial"><div class="tt">문디알 역대 순위 ›</div><div class="ds">2003년부터 삐스따·에세나리오 1~5위</div></a></p>`;
- ERAS.forEach(([key,name,range])=>{
+ let first=true;
+ ERAS.forEach(([key,name,range],i)=>{
   const items=sorted(NODES.filter(n=>g.tracks.includes(n.track)&&n.eraKey===key));
   if(!items.length)return;
-  h+=`<section class="era"><div class="era-head"><div class="era-num">${range}</div><h2 style="font-size:26px">${name}</h2></div><div class="timeline">${items.map(card).join('')}</div></section>`;
+  const [c,c2]=ERA_THEME[key];const open=openEras.has('track-'+key)||(first&&!openEras.has('track-closed'));
+  first=false;
+  h+=`<section class="fold ${open?'open':''}" style="--c:${c};--c2:${c2}">
+   <button onclick="toggleTrackEra('${key}')" aria-expanded="${open}"><span class="fno">${i+1}</span>
+   <span><span class="fnm">${name}</span><br><span class="frg">${range}</span></span>
+   <span class="fct">${items.length}개</span><span class="chev">▾</span></button>
+   ${open?`<div class="fbody"><div class="timeline">${items.map(card).join('')}</div></div>`:''}</section>`;
  });
  app.innerHTML=h;setNav('tracks');
 }
+window.toggleTrackEra=key=>{const k='track-'+key;openEras.has(k)?openEras.delete(k):openEras.add(k);openEras.add('track-closed');route()};
 function relCard(fromId,toId){
  const n=byId[toId];if(!n)return '';
  const r=REL[fromId+'>'+toId]||REL[toId+'>'+fromId];
@@ -233,10 +336,15 @@ function rankTable(rows){
 function mundialPage(){
  let h=`<a class="back" href="#/t/competitions">‹ 대회</a><h2 style="font-size:32px;margin:10px 0 4px">문디알 역대 순위</h2>
  <p style="color:#6f6152">2003년 시작된 세계 대회. 삐스따는 밀롱가 춤, 에세나리오는 무대 춤입니다.</p>`;
- [...MUNDIAL].sort((a,b)=>b.year-a.year).forEach(y=>{
-  h+=`<section class="era"><div class="era-head"><h2 style="font-size:26px">${y.year}</h2></div>
-  <div class="cat">삐스따</div>${rankTable(y.pista)}<div class="cat">에세나리오</div>${rankTable(y.escenario)}
-  ${y.note?`<p class="note">${esc(y.note)}</p>`:''}</section>`});
+ const years=[...MUNDIAL].sort((a,b)=>b.year-a.year);
+ if(!openYears.size&&years.length)openYears.add(years[0].year);
+ years.forEach(y=>{
+  const open=openYears.has(y.year);
+  h+=`<section class="fold ${open?'open':''}" style="--c:#144d3a;--c2:#2b8a5e">
+  <button onclick="toggleYear(${y.year})" aria-expanded="${open}"><span class="fno">★</span>
+  <span class="fnm">${y.year}</span><span class="chev">▾</span></button>
+  ${open?`<div class="fbody"><div class="cat">삐스따</div>${rankTable(y.pista)}<div class="cat">에세나리오</div>${rankTable(y.escenario)}
+  ${y.note?`<p class="note">${esc(y.note)}</p>`:''}</div>`:''}</section>`});
  app.innerHTML=h;setNav('mundial');
 }
 function searchPage(term){
